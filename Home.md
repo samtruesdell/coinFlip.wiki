@@ -1,6 +1,6 @@
 ## You've found the coin flip help pages.
 
-# The files in this project include
+### The files in this project include
 
 * coinFlip.Rproj: R projects use relative directories. The files here assume that you are opening R by opening this file and then running the programs. If you want to run the coin flip example without using a project file you will have to set the working directory first. If you are set up for version control using git you will need to open R using a project file.
 * runPre.R: Run this file first. It will clean out the results directory from any old coin flips that are saved there.
